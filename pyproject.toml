@@ -1,0 +1,16 @@
+[project]
+name = "jump-win"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "image>=1.5.33",
+    "nuitka>=2.8.4",
+    "numpy>=2.3.4",
+    "opencv-python>=4.11.0.86",
+    "pillow>=11.3.0",
+    "pyautogui>=0.9.54",
+    "pygetwindow>=0.0.9",
+    "pyyaml>=6.0.3",
+]
