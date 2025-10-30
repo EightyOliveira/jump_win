@@ -26,8 +26,8 @@ def run():
     detector = ScanPositionDetector(image_info)
     executor = Executor()
     executor.exec_detector(detector)
-    executor.cal_dist()
-    Action(Config.ratio).jump()
+    dist = executor.cal_dist()
+    Action(dist, Config.ratio).jump()
 
 
 if __name__ == "__main__":

@@ -25,7 +25,7 @@ class Action:
         press_time_ms = self.distance * self.ratio
         press_time_ms = max(press_time_ms, 200)
         press_time_sec = press_time_ms / 1000.0
-
+        # print(f"按压时长{press_time_sec}")
         # 生成随机偏移（使用实例属性）
         offset_x = random.randint(-self._max_offset_x, self._max_offset_x)
         offset_y = random.randint(-self._max_offset_y, self._max_offset_y)

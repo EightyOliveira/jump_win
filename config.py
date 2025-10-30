@@ -16,7 +16,7 @@ class Config:
     loop = True
 
     # 跳跃系数，用来决定跳跃距离和按压时间的关系
-    ratio: float = 1
+    ratio: float = 1.0
 
     # 中间方框最左侧像素点往内偏移一丢丢，排除掉扫描边框影响
     board_x_left_pixel = 8
