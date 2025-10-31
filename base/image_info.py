@@ -22,7 +22,7 @@ class ImageInfo:
         self._detect_edges()
         self._determine_scan_board()
 
-    def _detect_edges(self, blur_kernel=(5, 5), canny_low=50, canny_high=150) -> None:
+    def _detect_edges(self, blur_kernel=(3, 3), canny_low=30, canny_high=90) -> None:
         """
         对输入图像进行边缘检测预处理，并将结果保存到 self.edges
         """
@@ -43,7 +43,7 @@ class ImageInfo:
         mask = cv2.inRange(self.image, lower_black, upper_black)
 
         # 找到非黑区域（即有效区域）
-        non_black_mask = cv2.bitwise_not(mask)  # 反转：非黑区域为白色
+        non_black_mask = cv2.bitwise_not(mask) 
 
         # 查找轮廓
         contours, _ = cv2.findContours(non_black_mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
