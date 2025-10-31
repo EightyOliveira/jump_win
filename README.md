@@ -34,9 +34,7 @@ uv run main.py
 ![2](./img/image_with_target_pos.png)
 
 - 计算出两点距离
-$$
-distance = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
-$$
+$distance = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$
 
 - 调节系数计算按压时间
 ```python
